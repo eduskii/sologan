@@ -1,0 +1,10 @@
+{
+  "displayname": "SOLOGAN",
+  "author": "eduskii",
+  "what": "Two 1970s string machines in one FM-1. Layer six Solina registers or play the split Logan keyboard with independent bass and percussion. Hold chords, add phaser and plate reverb, and save your own sounds.",
+  "kinds": ["synth"],
+  "image": "Panels/Solina.png",
+  "cheat": "https://github.com/eduskii/sologan/releases/download/v1.0.2/SOLOGAN-102-User-Manual.pdf",
+  "color": "#FFC344",
+  "sounds": "own: synthesized oscillator tables, original Logan measurements and factory patches. Additional Felucca source assets are CC0 (Versilian Studios and Hügelton). See LICENSING.md."
+}

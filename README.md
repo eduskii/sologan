@@ -10,13 +10,15 @@ Turn ALGORITHM to switch instruments. On Solina, layer six registers and bring i
 
 Play up to 12 voices from the touch keys or over USB or TRS MIDI. Tap REC to latch a chord, then hold FX for 0.8 seconds to shape it with a four-stage phaser and plate reverb.
 
+[Download v1.0.2](https://github.com/eduskii/sologan/releases/tag/v1.0.2) · [Installation](INSTALLATION.md) · [Build guide](BUILDING.md) · [Licence and sound sources](LICENSING.md) · [Changes](CHANGELOG.md)
+
 ## Hear the factory bank
 
 [Listen to all 16 presets](SOLOGAN-102-Banco.wav) or [play the MIDI file](SOLOGAN-102-Banco.mid) through your FM-1. Solar System and Deep Space each contain eight factory sounds. A fresh installation starts on Solaris with all 16 user slots empty. Existing compatible user banks take precedence over the empty defaults.
 
 ## Installation
 
-Read the [English user manual](SOLOGAN-102-User-Manual.pdf) before installing. This firmware replaces the current instrument on your FM-1.
+Read the [English user manual](SOLOGAN-102-User-Manual.pdf) before installing. This firmware replaces the current instrument on your FM-1. SOLOGAN cannot read projects saved by other firmware. Back up before switching.
 
 1. Save any edits and make a full backup with M-Flasher. Keep the backup private and separate from the release files.
 2. Select [SOLOGAN-1.0.2.fwsc](SOLOGAN-1.0.2.fwsc) in M-Flasher. Preserve your bootloader and user data. Keep the instrument connected until verification completes.

@@ -1,0 +1,17 @@
+name: mutant.cloud
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: konsumer/mutantcloud@107a85d152583ca17236f9e18f504b5e1c8cc67f
+        with:
+          name: SOLOGAN
+          devices: fm1
+          tag: ${{ github.event.release.tag_name || 'v1.0.2' }}

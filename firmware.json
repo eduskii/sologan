@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "sologan",
+  "name": "SOLOGAN",
+  "author": "eduskii",
+  "license": "GPL-3.0-only",
+  "tagline": "Two string machines. One keyboard.",
+  "description": "Solina and Logan inspired string synthesizer for the M-VAVE FM-1 with 12 voices, ensemble, chord hold, phaser, plate reverb, 16 factory sounds and 16 user slots.",
+  "tags": ["synth", "midi", "ambient"],
+  "site": "https://github.com/eduskii/sologan/releases/latest",
+  "source": "https://github.com/eduskii/sologan",
+  "screenshot": "Panels/Solina.png",
+  "hardware": {"models": ["FM-1"], "features": ["backup"]},
+  "credits": "SOLOGAN by eduskii. Built on Felucca by Leo Kuroshita and contributors."
+}
