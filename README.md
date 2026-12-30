@@ -27,7 +27,7 @@ Read the [English user manual](SOLOGAN-102-User-Manual.pdf) before installing. T
 
 ## Logan and user memories
 
-In ORCH., set Perc and Bass to zero to silence the bass section. The fixed orchestral string layer remains audible through Lower and Upper. The on-screen sliders increase upwards, opposite to the drawbar-style controls on the original Logan.
+The on-screen sliders increase upwards, opposite to the drawbar-style controls on the original Logan.
 
 Reinstalling the firmware can leave earlier user sounds in place. To remove **all 16 active user sounds**, release the keys and pedal, switch off HOLD and let the tail fade. Press SEL, then EDIT. Turn SEL one step left to **Clear USER bank**, press SAVE to review and PLAY to confirm. HOME cancels before confirmation. Wait for **USER cleared**. This preserves the internal backup, GLOBAL settings and factory sounds.
 
